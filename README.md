@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> Life is a traveling to the edge of knowledge, then a leap taken. — D. H. Lawrence
+> Not how long, but how well you have lived is the main thing. — Seneca
 <!--END_SECTION:quote-->
 
 
