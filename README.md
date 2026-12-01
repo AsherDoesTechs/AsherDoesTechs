@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> Not how long, but how well you have lived is the main thing. — Seneca
+> It's necessary to get the losers out of your life if you want to live your dream. — Les Brown
 <!--END_SECTION:quote-->
 
 
