@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> It's necessary to get the losers out of your life if you want to live your dream. — Les Brown
+> Be thankful for everything that happens in your life; it's all an experience. — Roy T. Bennett
 <!--END_SECTION:quote-->
 
 
