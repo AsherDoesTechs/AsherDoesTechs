@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> Be thankful for everything that happens in your life; it's all an experience. — Roy T. Bennett
+> Life is a succession of lessons, which must be lived to be understood. — Ralph Waldo Emerson
 <!--END_SECTION:quote-->
 
 
