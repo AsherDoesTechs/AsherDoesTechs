@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> Life is a succession of lessons, which must be lived to be understood. — Ralph Waldo Emerson
+> You can often change your circumstances by changing your attitude. — Eleanor Roosevelt
 <!--END_SECTION:quote-->
 
 
