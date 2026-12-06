@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> You can often change your circumstances by changing your attitude. — Eleanor Roosevelt
+> Our happiness depends on the habit of mind we cultivate. — Norman Vincent Peale
 <!--END_SECTION:quote-->
 
 
