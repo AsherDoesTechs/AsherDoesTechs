@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> Our happiness depends on the habit of mind we cultivate. — Norman Vincent Peale
+> It is in the darkness that one finds the light. — Meister Eckhart
 <!--END_SECTION:quote-->
 
 
