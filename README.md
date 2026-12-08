@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> It is in the darkness that one finds the light. — Meister Eckhart
+> Each time we don't say what we wanna say, we're dying. — Yoko Ono
 <!--END_SECTION:quote-->
 
 
