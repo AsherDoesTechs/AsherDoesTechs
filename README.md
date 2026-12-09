@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> Each time we don't say what we wanna say, we're dying. — Yoko Ono
+> Your visions will become clear only when you can look into your own heart. Who looks outside, dreams; who looks inside, awakes. — Carl Jung
 <!--END_SECTION:quote-->
 
 
