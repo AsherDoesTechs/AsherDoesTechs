@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> People have the illusion that all over the world, all the time, all kinds of fantastic things are happening. — David Brinkley
+> You will not do incredible things without an incredible dream. — John Eliot
 <!--END_SECTION:quote-->
 
 
