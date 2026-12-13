@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> People have the illusion that all over the world, all the time, all kinds of fantastic things are happening. — David Brinkley
+> There are only encounters in history. There are no accidents. — Pablo Picasso
 <!--END_SECTION:quote-->
 
 
