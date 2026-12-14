@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> There are only encounters in history. There are no accidents. — Pablo Picasso
+> Nothing ever goes away until it has taught us what we need to know. — Pema Chodron
 <!--END_SECTION:quote-->
 
 
