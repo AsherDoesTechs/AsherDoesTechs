@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> Nothing ever goes away until it has taught us what we need to know. — Pema Chodron
+> Your business is not to 'get somewhere' - it is to be here. — Dan Millman
 <!--END_SECTION:quote-->
 
 
