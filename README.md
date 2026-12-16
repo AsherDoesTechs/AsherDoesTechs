@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> Your business is not to 'get somewhere' - it is to be here. — Dan Millman
+> The saddest aspect of life is that there is no one on earth whose happiness is such that he won't sometimes wish he were dead rather than alive. — Herodotus
 <!--END_SECTION:quote-->
 
 
