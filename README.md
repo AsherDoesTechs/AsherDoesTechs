@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> The saddest aspect of life is that there is no one on earth whose happiness is such that he won't sometimes wish he were dead rather than alive. — Herodotus
+> It doesn't matter how slow you go, as long as you don't stop. — Confucius
 <!--END_SECTION:quote-->
 
 
