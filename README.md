@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> It doesn't matter how slow you go, as long as you don't stop. — Confucius
+> A leader leads by example, not by force. — Sun Tzu
 <!--END_SECTION:quote-->
 
 
