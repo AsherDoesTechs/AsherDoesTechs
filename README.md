@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> A leader leads by example, not by force. — Sun Tzu
+> Elegance does not consist in putting on a new dress. — Coco Chanel
 <!--END_SECTION:quote-->
 
 
