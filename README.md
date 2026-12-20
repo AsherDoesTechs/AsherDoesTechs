@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> Elegance does not consist in putting on a new dress. — Coco Chanel
+> Freedom from desire leads to inner peace. — Lao Tzu
 <!--END_SECTION:quote-->
 
 
