@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> Freedom from desire leads to inner peace. — Lao Tzu
+> The deeper the truth in a creative work, the longer it will live. — Charlie Chaplin
 <!--END_SECTION:quote-->
 
 
