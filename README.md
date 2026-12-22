@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> The deeper the truth in a creative work, the longer it will live. — Charlie Chaplin
+> The first rule of business; treat others like they want to treat you. — Charles Dickens
 <!--END_SECTION:quote-->
 
 
