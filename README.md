@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> The first rule of business; treat others like they want to treat you. — Charles Dickens
+> Greatness lies not in being strong, but in the right use of strength. — Henry Ward Beecher
 <!--END_SECTION:quote-->
 
 
