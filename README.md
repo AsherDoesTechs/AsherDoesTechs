@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> Greatness lies not in being strong, but in the right use of strength. — Henry Ward Beecher
+> It still holds true that man is most uniquely human when he turns obstacles into opportunities. — Eric Hoffer
 <!--END_SECTION:quote-->
 
 
