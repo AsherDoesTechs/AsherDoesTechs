@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> It still holds true that man is most uniquely human when he turns obstacles into opportunities. — Eric Hoffer
+> Extraordinary results happen only when you give the best you have to become the best you can be at your most important work. — Gary Keller
 <!--END_SECTION:quote-->
 
 
