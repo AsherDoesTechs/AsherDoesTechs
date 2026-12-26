@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> Extraordinary results happen only when you give the best you have to become the best you can be at your most important work. — Gary Keller
+> It is not enough to win a war; it is more important to organize the peace. — Aristotle
 <!--END_SECTION:quote-->
 
 
