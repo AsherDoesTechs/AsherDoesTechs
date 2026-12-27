@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> It is not enough to win a war; it is more important to organize the peace. — Aristotle
+> Judge a man by his questions rather than his answers. — Voltaire
 <!--END_SECTION:quote-->
 
 
