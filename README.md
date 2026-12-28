@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> Judge a man by his questions rather than his answers. — Voltaire
+> Don't wish it were easier, wish you were better. — Jim Rohn
 <!--END_SECTION:quote-->
 
 
