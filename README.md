@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> Don't wish it were easier, wish you were better. — Jim Rohn
+> Prefer to be defeated in the presence of the wise than to excel among fools. — Dogen
 <!--END_SECTION:quote-->
 
 
