@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> I enjoy life when things are happening. I don't care if it's good things or bad things. That means you're alive. — Joan Rivers
+> Peace if possible, truth at all costs. — Martin Luther
 <!--END_SECTION:quote-->
 
 
