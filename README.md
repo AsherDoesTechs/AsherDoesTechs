@@ -57,7 +57,7 @@ Click here => https://asher-basco.vercel.app
 ### 🔁 Daily Quote
 
 <!--START_SECTION:quote-->
-> When you believe in a thing, believe in it all the way, implicitly and unquestionable. — Walt Disney
+> To arrive at the simplest truth requires years of contemplation. — Isaac Newton
 <!--END_SECTION:quote-->
 
 
